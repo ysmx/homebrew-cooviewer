@@ -7,7 +7,7 @@ cask "cooviewer" do
   desc "macOS image viewer for comics/manga. macOS 12.0+ Universal binary. Supports ZIP, RAR, CBZ, CBR, 7Z, PDF, etc."
   homepage "https://github.com/ysmx/cooViewer"
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "cooViewer.app"
 
