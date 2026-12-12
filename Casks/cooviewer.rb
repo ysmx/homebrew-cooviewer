@@ -1,6 +1,6 @@
 cask "cooviewer" do
-  version "1.7.1"
-  sha256 "a1cb2188c6429e68bb422e0ee11bf227060282074794dde90a8d99b776bb09b9"
+  version "1.7.2"
+  sha256 "59a248596fad9faaa3aa582e03b774fec4f58f7ef9a2067b2952c7288a23037d"
 
   url "https://github.com/ysmx/cooViewer/releases/download/v#{version}/cooViewer.zip"
   name "cooViewer"
