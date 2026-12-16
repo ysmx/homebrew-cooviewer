@@ -7,8 +7,6 @@ cask "cooviewer" do
   desc "macOS image viewer for comics/manga. macOS 10.14+ Universal binary. Supports ZIP, RAR, CBZ, CBR, 7Z, PDF, etc."
   homepage "https://github.com/ysmx/cooViewer"
 
-  depends_on macos: :mojave
-
   app "cooViewer.app"
 
   postflight_steps do
